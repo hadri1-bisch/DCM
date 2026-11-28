@@ -1,7 +1,7 @@
-# [Project Title — e.g., Swiss Healthcare Costs Evolution (2006–Present)]
+# [Swiss Healthcare Costs Evolution (2006–Present)]
 
 ## 1. Research Question & Overview
-> *"[Insert your final research question here — e.g., How has the evolution of healthcare costs in Switzerland since 2006 been distributed across different types of providers, and which category drives the largest share of the overall increase?]"*
+> *How has the evolution of healthcare costs in Switzerland since 2006 been distributed across different types of providers (e.g., hospitals vs. medical practices vs. outpatient care), and which category drives the largest share of the overall increase?*
 
 **Short Description:**
 [Briefly explain in 2-3 sentences what the project does, why it matters, and what the end-user can explore in the dashboard.]
